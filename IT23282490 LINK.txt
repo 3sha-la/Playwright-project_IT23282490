@@ -1,7 +1,0 @@
-Git Repository Link (IT23282490 – Assignment 1)
-
-Replace the line below with your actual public repository URL after you push this project to GitHub/GitLab/Bitbucket.
-
-https://github.com/YOUR_USERNAME/It23282490
-
-Ensure the repository is publicly accessible. Repositories that cannot be accessed during marking will not be evaluated.
